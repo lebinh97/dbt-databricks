@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+
+# dbt build output
+tpch_lab/target/
+tpch_lab/dbt_packages/
+tpch_lab/logs/
+logs/
+
+# secrets
+.env
+.user.yml
